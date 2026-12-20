@@ -25,7 +25,7 @@
     "fake-indexeddb": "6.2.9",
     "happy-dom": "21.0.4",
     "typescript": "^6.0.3",
-    "vite": "8.4.1",
+    "vite": "8.4.4",
     "vitest": "5.1.2",
     "vue-tsc": "3.4.1"
   }
